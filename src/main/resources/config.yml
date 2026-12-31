@@ -1,0 +1,94 @@
+timers:            # seconds
+  teleport-warmup: 10
+  request-expiry: 60
+  combat: 40
+  lunge-cooldown: 20
+  riptide-cooldown: 20
+
+spawn:
+  world: world     # your Overworld
+  radius: 100      # around X=0 Z=0
+  attempts: 40
+  water-fallback: true   # if no dry land is found, arrive floating on water
+
+homes:
+  default: 2       # players with no rank
+
+ranks:             # group = LuckPerms group name (lowercase)
+  owner:        {group: owner,        homes: 13, ender-pages: 5, hero-level: 6, extra-slots: 36}
+  developer:    {group: developer,    homes: 13, ender-pages: 5, hero-level: 6, extra-slots: 36}
+  manager:      {group: manager,      homes: 13, ender-pages: 5, hero-level: 6, extra-slots: 36}
+  admin:        {group: admin,        homes: 13, ender-pages: 5, hero-level: 6, extra-slots: 36}
+  srmod:        {group: srmod,        homes: 8, ender-pages: 3, hero-level: 4, extra-slots: 18}
+  mod:          {group: mod,          homes: 5, ender-pages: 2, hero-level: 2, extra-slots: 9}
+  topspender:   {group: topspender, homes: 20, ender-pages: 8, hero-level: 7, extra-slots: 90}
+  famous:       {group: famous, homes: 15, ender-pages: 6, hero-level: 5, extra-slots: 45}
+  plusplusplus: {group: plusplusplus, homes: 13, ender-pages: 5, hero-level: 4, extra-slots: 36}
+  media:        {group: media, homes: 8,  ender-pages: 2, hero-level: 2, extra-slots: 36}
+  plusplus:     {group: plusplus, homes: 8,  ender-pages: 2, hero-level: 2, extra-slots: 18}
+  plus:         {group: plus, homes: 5,  ender-pages: 1, hero-level: 1, extra-slots: 9}
+
+combat:
+  punish-kicks: true            # a kick while in combat counts as leaving
+  drop-locked-extra-on-death: true
+  blocked-commands:             # plugin:prefixed forms and registered aliases are matched too
+    - tpa
+    - tpahere
+    - tpaccept
+    - home
+    - sethome
+    - team home
+    - spawn
+    - ec
+
+item-limits:       # most a player can carry, inventory + extra inventory. -1 = no limit
+  GOLDEN_APPLE: 128
+  ENCHANTED_GOLDEN_APPLE: 2
+  TOTEM_OF_UNDYING: 1
+  BREEZE_ROD: 64
+  HEALTH_POTION: 50          # Healing I and II: drinkable, splash and lingering
+  COBWEB: 128
+  EXPERIENCE_BOTTLE: 192     # bottle o' enchanting, 3 stacks
+
+messages:          # MiniMessage format
+  item-limit: "<red>You're over an item limit, so the extra was dropped."
+  players-only: "<red>Only players can use this."
+  no-rank: "<red>Your rank does not include that command."
+  usage: "<red>Usage: {usage}"
+  not-online: "<red>That player is not online."
+  self: "<red>You can't teleport to yourself."
+  request-sent: "<green>Request sent to {player}."
+  request-tpa: "<yellow>{player} wants to teleport to you. /tpaccept or /tpdeny"
+  request-tpahere: "<yellow>{player} wants you to teleport to them. /tpaccept or /tpdeny"
+  request-none: "<red>You have no pending request."
+  request-expired: "<gray>Your request with {player} expired."
+  request-accepted: "<green>{player} accepted."
+  request-denied: "<red>{player} denied the request."
+  request-mover-combat: "<red>{player} is in combat."
+  countdown-title: "<gold>{seconds}"
+  countdown-subtitle: "<gray>Don't move"
+  teleport-moved: "<red>Teleport cancelled: you moved."
+  teleport-combat: "<red>Teleport cancelled: you're in combat."
+  teleport-cancelled: "<red>Teleport cancelled."
+  teleport-failed: "<red>Couldn't find a safe destination."
+  teleported: "<green>Teleported."
+  home-set: "<green>Home {name} set."
+  home-deleted: "<green>Home {name} deleted."
+  home-missing: "<red>No home called {name}."
+  home-limit: "<red>You've reached your limit of {limit} homes."
+  home-locked: "<red>That home is locked until you regain your rank."
+  home-name: "<red>Use 1-32 letters, numbers, _ or -."
+  combat-bar: "<red>In combat: {seconds}s"
+  combat-blocked: "<red>You can't use that in combat."
+  combat-logout: "<red>{victim} was killed by {attacker}"
+  lunge-locked: "<red>Lunge disabled for {seconds}s."
+  riptide-locked: "<red>Riptide disabled for {seconds}s."
+  pearl-blocked: "<red>Ender pearls are disabled."
+  ender-title: "Ender Chest {page}/{pages} (click outside)"
+  extra-title: "Extra Inventory {page}/{pages} (click outside)"
+  extra-empty: "<red>You have no extra slots."
+  locked-slot: "<red>Locked"
+  data-error: "<red>Your data could not be loaded. Tell an admin."
+  rank-given: "<green>Gave {rank} to {player}."
+  rank-removed: "<green>Removed rank from {player}."
+  rank-unknown: "<red>Unknown player or rank."

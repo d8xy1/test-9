@@ -1,0 +1,12 @@
+# "+" is not legal in a Bukkit plugin name, so "Combat+TPA+Ranks" is only the description.
+name: CombatTPARanks
+version: '1.0.0'
+main: me.ctr.CtrPlugin
+api-version: '1.21.11'
+depend: [LuckPerms]
+description: Combat+TPA+Ranks
+# Commands are registered in code (Paper Brigadier API) so that /enchant overrides the vanilla command.
+permissions:
+  combatranks.admin:
+    description: Use /rank give and /rank remove
+    default: op
